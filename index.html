@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AZ Boyama - Ücretsiz boyama sayfaları çocuklar ve yetişkinler için</title>
+  <meta name="description" content="AZ Boyama - Ücretsiz boyama sayfaları çocuklar ve yetişkinler için. Binlerce yazdırılabilir boyama sayfası, hayvanlar, doğa, çizgi film karakterleri, mandala ve daha fazlası.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800;14..32,900&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #faf6f0;
+      color: #1a1a2e;
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 0 30px;
+    }
+
+    /* ===== HEADER ===== */
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+      border-bottom: 3px solid rgba(255, 107, 53, 0.1);
+      margin-bottom: 40px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .logo img {
+      height: 55px;
+      width: auto;
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(255, 107, 53, 0.15);
+    }
+
+    .logo h1 {
+      font-size: 1.8rem;
+      font-weight: 900;
+      color: #1a1a2e;
+      letter-spacing: -0.5px;
+    }
+
+    .logo h1 span {
+      color: #ff6b35;
+      background: rgba(255, 107, 53, 0.08);
+      padding: 0 12px;
+      border-radius: 12px;
+    }
+
+    .logo p {
+      font-size: 0.8rem;
+      color: #6a6a7e;
+      margin-top: 2px;
+      font-weight: 500;
+    }
+
+    .header-badge {
+      background: linear-gradient(135deg, #ff6b35, #e85a2a);
+      color: white;
+      padding: 10px 28px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      box-shadow: 0 4px 25px rgba(255, 107, 53, 0.25);
+      letter-spacing: 0.3px;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      margin-bottom: 50px;
+      background: white;
+      border-radius: 40px;
+      overflow: hidden;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.04);
+      border: 1px solid rgba(255, 107, 53, 0.06);
+    }
+
+    .hero-left {
+      padding: 50px 45px 45px;
+      background: white;
+    }
+
+    .hero-left .badge {
+      background: linear-gradient(135deg, #ff6b35, #e85a2a);
+      color: white;
+      padding: 4px 18px;
+      border-radius: 50px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      display: inline-block;
+      margin-bottom: 14px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .hero-left h2 {
+      font-size: 2.8rem;
+      font-weight: 900;
+      line-height: 1.1;
+      margin-bottom: 14px;
+      color: #1a1a2e;
+      letter-spacing: -1.5px;
+    }
+
+    .hero-left h2 em {
+      color: #ff6b35;
+      font-style: normal;
+      background: rgba(255, 107, 53, 0.08);
+      padding: 0 10px;
+      border-radius: 8px;
+      display: inline-block;
+    }
+
+    .hero-left p {
+      font-size: 1.05rem;
+      color: #4a4a5a;
+      margin-bottom: 20px;
+      max-width: 480px;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 35px;
+      margin-top: 8px;
+    }
+
+    .hero-stats .stat .number {
+      font-size: 1.8rem;
+      font-weight: 900;
+      color: #1a1a2e;
+      line-height: 1;
+    }
+
+    .hero-stats .stat .label {
+      font-size: 0.75rem;
+      color: #6a6a7e;
+      font-weight: 500;
+      display: block;
+    }
+
+    .hero-right {
+      background: linear-gradient(135deg, #fff5f0 0%, #fef0e8 100%);
+      padding: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 320px;
+    }
+
+    .hero-right img {
+      width: 100%;
+      max-height: 300px;
+      object-fit: contain;
+      border-radius: 20px;
+      filter: drop-shadow(0 10px 30px rgba(255, 107, 53, 0.08));
+    }
+
+    /* ===== FEATURES - dạng mosaic ===== */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-bottom: 45px;
+    }
+
+    .feature-item {
+      background: white;
+      padding: 24px 18px 22px;
+      border-radius: 24px;
+      text-align: center;
+      border: 1px solid rgba(255, 107, 53, 0.04);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .feature-item::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #ff6b35, #e85a2a);
+      transform: scaleX(0);
+      transition: transform 0.3s ease;
+    }
+
+    .feature-item:hover::after {
+      transform: scaleX(1);
+    }
+
+    .feature-item:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 40px rgba(255, 107, 53, 0.06);
+      border-color: rgba(255, 107, 53, 0.12);
+    }
+
+    .feature-item .icon {
+      font-size: 2.4rem;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .feature-item h4 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #1a1a2e;
+    }
+
+    .feature-item p {
+      font-size: 0.8rem;
+      color: #6a6a7e;
+      margin-top: 2px;
+    }
+
+    /* ===== ABOUT ===== */
+    .about-section {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 30px;
+      margin-bottom: 40px;
+    }
+
+    .about-main {
+      background: white;
+      padding: 35px 40px;
+      border-radius: 28px;
+      border-top: 6px solid #ff6b35;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+    }
+
+    .about-main h3 {
+      font-size: 1.7rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+      color: #1a1a2e;
+      letter-spacing: -0.5px;
+    }
+
+    .about-main h3 span {
+      color: #ff6b35;
+    }
+
+    .about-main p {
+      font-size: 0.95rem;
+      color: #3a3a4a;
+      margin-bottom: 8px;
+    }
+
+    .about-main strong {
+      color: #ff6b35;
+    }
+
+    .about-side {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .about-side .info-card {
+      background: white;
+      padding: 20px 24px;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+      border: 1px solid rgba(255, 107, 53, 0.04);
+      flex: 1;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      transition: all 0.3s ease;
+    }
+
+    .about-side .info-card:hover {
+      border-color: rgba(255, 107, 53, 0.12);
+      transform: translateX(4px);
+    }
+
+    .about-side .info-card .icon-box {
+      width: 46px;
+      height: 46px;
+      background: rgba(255, 107, 53, 0.08);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+
+    .about-side .info-card .content .label {
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #8a8a9e;
+      font-weight: 600;
+      display: block;
+    }
+
+    .about-side .info-card .content .value {
+      font-size: 0.9rem;
+      color: #1a1a2e;
+      font-weight: 500;
+    }
+
+    .about-side .info-card .content .value a {
+      color: #1a1a2e;
+      text-decoration: none;
+      border-bottom: 2px solid rgba(255, 107, 53, 0.15);
+      transition: 0.2s;
+    }
+
+    .about-side .info-card .content .value a:hover {
+      color: #ff6b35;
+      border-bottom-color: #ff6b35;
+    }
+
+    .about-side .info-card .content .value .address-text {
+      color: #1a1a2e;
+      font-size: 0.85rem;
+    }
+
+    /* ===== SOCIAL BLOCKS ===== */
+    .social-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 25px;
+      margin: 30px 0 30px;
+    }
+
+    .social-card {
+      background: white;
+      border-radius: 28px;
+      padding: 28px 30px 30px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+      border: 1px solid rgba(255, 107, 53, 0.04);
+      transition: all 0.3s ease;
+    }
+
+    .social-card:hover {
+      border-color: rgba(255, 107, 53, 0.1);
+      box-shadow: 0 8px 30px rgba(255, 107, 53, 0.04);
+    }
+
+    .social-card .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 14px;
+      border-bottom: 2px solid rgba(255, 107, 53, 0.06);
+      margin-bottom: 14px;
+    }
+
+    .social-card .card-header .title {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: #1a1a2e;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .social-card .card-header .count {
+      background: linear-gradient(135deg, #ff6b35, #e85a2a);
+      color: white;
+      font-size: 0.65rem;
+      padding: 2px 14px;
+      border-radius: 20px;
+      font-weight: 700;
+    }
+
+    .social-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .social-list a {
+      color: #3a3a4a;
+      text-decoration: none;
+      font-size: 0.82rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 4px 8px;
+      border-radius: 10px;
+      transition: all 0.2s ease;
+    }
+
+    .social-list a:hover {
+      background: rgba(255, 107, 53, 0.04);
+      color: #1a1a2e;
+      padding-left: 12px;
+    }
+
+    .social-list .icon-sm {
+      font-size: 0.9rem;
+      width: 24px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    .social-list .link-text {
+      word-break: break-all;
+    }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      margin-top: 45px;
+      padding: 25px 0 15px;
+      border-top: 2px solid rgba(255, 107, 53, 0.06);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #6a6a7e;
+    }
+
+    .footer a {
+      color: #1a1a2e;
+      text-decoration: none;
+      border-bottom: 2px solid rgba(255, 107, 53, 0.1);
+      padding-bottom: 2px;
+      transition: 0.2s;
+    }
+
+    .footer a:hover {
+      color: #ff6b35;
+      border-bottom-color: #ff6b35;
+    }
+
+    .footer .footer-links {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 1024px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-right {
+        min-height: 200px;
+        padding: 20px;
+      }
+
+      .hero-right img {
+        max-height: 180px;
+      }
+
+      .about-section {
+        grid-template-columns: 1fr;
+      }
+
+      .social-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 0 16px;
+      }
+
+      .header {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+      }
+
+      .logo {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .logo img {
+        height: 45px;
+      }
+
+      .hero-left {
+        padding: 30px 25px;
+      }
+
+      .hero-left h2 {
+        font-size: 2rem;
+      }
+
+      .hero-stats {
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .features {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .about-main {
+        padding: 25px 20px;
+      }
+
+      .about-side .info-card {
+        padding: 16px 18px;
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .social-card {
+        padding: 20px;
+      }
+
+      .footer {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+      }
+
+      .footer .footer-links {
+        flex-direction: column;
+        gap: 6px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .features {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-left h2 {
+        font-size: 1.6rem;
+      }
+
+      .header-badge {
+        font-size: 0.75rem;
+        padding: 8px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="logo">
+      <img src="logo.jpg" alt="AZ Boyama logo">
+      <div>
+        <h1><span>AZ</span> Boyama</h1>
+        <p>Ücretsiz boyama sayfaları · çocuklar ve yetişkinler için</p>
+      </div>
+    </div>
+    <div class="header-badge">
+      🎨 Hemen Boyamaya Başla
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-left">
+      <span class="badge">✨ Yaratıcılığını Keşfet</span>
+      <h2>Boyama <em>Herkes İçin</em></h2>
+      <p>Hayvanlardan doğaya, çizgi film karakterlerinden mandala tasarımlarına kadar binlerce ücretsiz boyama sayfası.</p>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="number">1000+</span>
+          <span class="label">Boyama Sayfası</span>
+        </div>
+        <div class="stat">
+          <span class="number">20+</span>
+          <span class="label">Kategori</span>
+        </div>
+        <div class="stat">
+          <span class="number">∞</span>
+          <span class="label">Yaratıcılık</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <img src="banner.png" alt="AZ Boyama - Ücretsiz boyama sayfaları">
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <div class="features">
+    <div class="feature-item">
+      <span class="icon">🖨️</span>
+      <h4>Kolay Yazdır</h4>
+      <p>Tek tıkla indir ve yazdır</p>
+    </div>
+    <div class="feature-item">
+      <span class="icon">📱</span>
+      <h4>Tüm Cihazlar</h4>
+      <p>Bilgisayar, tablet ve mobil</p>
+    </div>
+    <div class="feature-item">
+      <span class="icon">🧩</span>
+      <h4>Beceri Geliştirme</h4>
+      <p>Motor beceriler, odaklanma, hayal gücü</p>
+    </div>
+    <div class="feature-item">
+      <span class="icon">🛡️</span>
+      <h4>Güvenli Ortam</h4>
+      <p>Tüm aile için uygun içerik</p>
+    </div>
+  </div>
+
+  <!-- ===== ABOUT ===== -->
+  <div class="about-section">
+    <div class="about-main">
+      <h3>🌱 <span>AZ Boyama</span> Hakkında</h3>
+      <p><strong>AZ Boyama</strong>, çocuklar ve yetişkinlere yönelik özel olarak hazırlanan boyama koleksiyonları ile her yaş grubuna hitap eden zengin ve çeşitli içerikler sunar. Farklı temalara sahip binlerce yazdırılabilir boyama sayfasını internet üzerinden kolayca inceleyebilir, ilgi alanlarınıza uygun olanları seçerek keyifli bir deneyim yaşayabilirsiniz.</p>
+      <p>Hayvanlardan doğaya, çizgi film karakterlerinden mandala tasarımlarına kadar geniş bir yelpazeye sahip bu koleksiyonlar, hem eğlenceli vakit geçirmeyi sağlar hem de yaratıcılığı, odaklanmayı ve el becerilerini geliştirmeye yardımcı olur.</p>
+      <p>✔ Beğendiğiniz boyama sayfalarını bilgisayarınıza indirerek dilediğiniz zaman kullanabilir ya da doğrudan yazdırarak hemen renklendirmeye başlayabilirsiniz.</p>
+    </div>
+    <div class="about-side">
+      <div class="info-card">
+        <div class="icon-box">🌐</div>
+        <div class="content">
+          <span class="label">Website</span>
+          <div class="value">
+            <a href="https://azboyama.com/" target="_blank">azboyama.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="icon-box">📍</div>
+        <div class="content">
+          <span class="label">Adres</span>
+          <div class="value">
+            <span class="address-text">Harbiye Neighborhood, Darülbedai St No:8, 34367 Şişli, İstanbul</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SOCIAL BLOCKS ===== -->
+  <div class="social-grid">
+    <!-- Block 1 -->
+    <div class="social-card">
+      <div class="card-header">
+        <span class="title">🌐 Other blog networking sites</span>
+        <span class="count">1/2</span>
+      </div>
+      <div class="social-list">
+        <a href="https://azboyama.github.io/" target="_blank">
+          <span class="icon-sm">🐙</span>
+          <span class="link-text">azboyama.github.io/</span>
+        </a>
+        <a href="https://azboyama.blogspot.com/" target="_blank">
+          <span class="icon-sm">📝</span>
+          <span class="link-text">azboyama.blogspot.com/</span>
+        </a>
+        <a href="https://sites.google.com/view/azboyama/" target="_blank">
+          <span class="icon-sm">🔗</span>
+          <span class="link-text">sites.google.com/view/azboyama/</span>
+        </a>
+        <a href="https://azboyama.tumblr.com/" target="_blank">
+          <span class="icon-sm">📷</span>
+          <span class="link-text">azboyama.tumblr.com/</span>
+        </a>
+        <a href="https://azboyama5.wixsite.com/az-boyama" target="_blank">
+          <span class="icon-sm">🎨</span>
+          <span class="link-text">azboyama5.wixsite.com/az-boyama</span>
+        </a>
+        <a href="https://azboyama.wordpress.com/" target="_blank">
+          <span class="icon-sm">📄</span>
+          <span class="link-text">azboyama.wordpress.com/</span>
+        </a>
+        <a href="https://www.patreon.com/cw/AZBoyama" target="_blank">
+          <span class="icon-sm">❤️</span>
+          <span class="link-text">patreon.com/cw/AZBoyama</span>
+        </a>
+        <a href="https://azboyama.quora.com/" target="_blank">
+          <span class="icon-sm">❓</span>
+          <span class="link-text">azboyama.quora.com/</span>
+        </a>
+        <a href="https://azboyama.livejournal.com/profile/" target="_blank">
+          <span class="icon-sm">📓</span>
+          <span class="link-text">azboyama.livejournal.com/</span>
+        </a>
+        <a href="https://ameblo.jp/azboyama/" target="_blank">
+          <span class="icon-sm">🇯🇵</span>
+          <span class="link-text">ameblo.jp/azboyama/</span>
+        </a>
+        <a href="https://azboyama.hashnode.dev/" target="_blank">
+          <span class="icon-sm">💻</span>
+          <span class="link-text">azboyama.hashnode.dev/</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Block 2 -->
+    <div class="social-card">
+      <div class="card-header">
+        <span class="title">🌐 Other blog networking sites</span>
+        <span class="count">2/2</span>
+      </div>
+      <div class="social-list">
+        <a href="https://listium.com/@azboyama/" target="_blank">
+          <span class="icon-sm">📋</span>
+          <span class="link-text">listium.com/@azboyama/</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div>
+      <strong>AZ Boyama</strong> © 2026
+    </div>
+    <div class="footer-links">
+      <a href="https://azboyama.com/" target="_blank">azboyama.com</a>
+      <span style="color:#c8c8d8;">|</span>
+      <span style="color:#8a8a9e;">Tüm hakları saklıdır</span>
+    </div>
+  </footer>
+
+</div>
+
+</body>
+</html>
